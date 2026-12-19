@@ -1,0 +1,225 @@
+{
+  "longitude": -119.7639617,
+  "input_id": "46999665-bfc4-45b7-ac66-c5d10c105163",
+  "link": "https://www.google.com/maps/place/A+%26+A+Crane+Service+Inc/data=!4m7!3m6!1s0x8094f5670d4eee85:0xf7bbdf1de92ecd81!8m2!3d36.6775588!4d-119.7639617!16s%2Fg%2F1tm12vnp!19sChIJhe5ODWf1lIARgc0u6R3fu_c?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "17851106867572297089",
+  "title": "A & A Crane Service Inc",
+  "categories": [
+    "Crane service"
+  ],
+  "category": "Crane service",
+  "address": "4013 S Orange Ave, Fresno, CA 93725",
+  "open_hours": {
+    "Friday": [
+      "Open 24 hours"
+    ],
+    "Monday": [
+      "Open 24 hours"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Open 24 hours"
+    ],
+    "Thursday": [
+      "Open 24 hours"
+    ],
+    "Tuesday": [
+      "Open 24 hours"
+    ],
+    "Wednesday": [
+      "Open 24 hours"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 974-0685",
+  "plus_code": "M6HP+2C Fresno, California",
+  "review_count": 41,
+  "review_rating": 4.8,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 37
+  },
+  "latitude": 36.6775588,
+  "longtitude": -119.7639617,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whl-__kGFFP5EwWpmy2KR6fy2arADbJUOYuImWuxEDiqhrpj-1U5TIKeIR0hKplgHIOMhKPirR23E5MY8Tw4UVCDduDULIeXchJb2hd_Ihw9FgP0fLxWk6h0YjFBoVtQyYcezFU=w408-h306-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x8094f5670d4eee85:0xf7bbdf1de92ecd81",
+  "street_view_url": "",
+  "place_id": "ChIJhe5ODWf1lIARgc0u6R3fu_c",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "114209531599668858411",
+    "name": "A & A Crane Service Inc (Owner)",
+    "link": "https://www.google.com/maps/contrib/114209531599668858411"
+  },
+  "complete_address": {
+    "borough": "Roosevelt",
+    "street": "4013 S Orange Ave",
+    "city": "Fresno",
+    "postal_code": "93725",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Misael Mendez",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLeDJ1WfNRm5RZxnruJn2R4ccVB5mwZR00YDkV8OSc-ve0KtA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I have use the service 3 times so far. Shawn and his crane operators are very experienced. I’m glad I found them it’s been a great experience working with them. Thank you A&A cranes.\n_____Mendez Brothers Tree services",
+      "Images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgY_JSOLSCZUCsZT6odUzQ6dYza8aYFd6z7E_X899yjxG00MFUVRkAuXRcZbcINAAiSxwmVzGW1uzcMGwhAkDtaD_P46rjE4W3Eqf_ekMwmrpR3J0JZH7F1YRq2_gaf5NlSmGUA=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPHndZxd7opfAw2-0U7nsv8-8nQHYs374tWqv4mpw5J6LlPXcnAotohwHljTQb9HqqCDAFlo3YW6xLxDz2PwhQIxlXMBjjK_fDb2ARz1OxEOzGFklpU2iHVd_Wu2epZ_1wH17m=k-no"
+      ],
+      "When": "2 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNIZzY2RWpBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/105176537156727253305/reviews?hl=en-US",
+      "posted_at_unix_micros": 1725771102284341,
+      "updated_at_unix_micros": 1725771102284341,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I have use the service 3 times so far. Shawn and his crane operators are very experienced. I’m glad I found them it’s been a great experience working with them. Thank you A&A cranes.\n_____Mendez Brothers Tree services",
+      "text_translated": "",
+      "published_at": "2024-09-08T04:51:42.284341Z"
+    },
+    {
+      "Name": "James Miguel",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIfIGvqdNpXNQ-Y8ldLm7z0M8zkAbn2p1D8e4d4chh44Ty7zw=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Came out on a 2 hour notice, they also worked with me on a slight delay and had very reasonable pricing! I couldnt recommend them more.",
+      "Images": null,
+      "When": "3 months ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tsSFkzRm9kbUk1VUVab1psRTJWWFZPY0V0RE0zYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/100433426978748129907/reviews?hl=en-US",
+      "posted_at_unix_micros": 1787591725851928,
+      "updated_at_unix_micros": 1787591725851928,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Came out on a 2 hour notice, they also worked with me on a slight delay and had very reasonable pricing! I couldnt recommend them more.",
+      "text_translated": "",
+      "reply_text_original": "Thanks for the opportunity to serve you. I'm glad everything thing went well.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1788537989000000,
+      "reply_updated_at_unix_micros": 1788537989000000,
+      "published_at": "2026-08-24T17:15:25.851928Z"
+    },
+    {
+      "Name": "Casey Cornell",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjX3O6tOjTg7krmQJKzwFR7zZuuvC9JY7XgZK4avPQC4WZ48w0c=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "These guys are amazing. Had a very tricky shipping container to move. They handled it with zero issue. I can’t recommend A&A enough.",
+      "Images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjLxr_IlGVs300DkjyWY3GnW99UmHCu1NpachyKKQYRwws2x9M7rSaUW7dNuaLCP01VLtD6vS-TlAND0baEY9Fyfs6Ank-fFI53AHKIqLvAut1uhGbrqrEnXH9vIdTOWVwrDJnM=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WgXsIZPL1WzFizbkTtqRrANE3q4t5UhTXBXqzyyrYrxg57xkbYY0zvAyfTd5isMIMhqwPdp_xniKNQG1TV5yrUziiv9OkxWpCVn6iNqUyzOkepvmNVn6XNu2Ad2W7VZc3upimEZFg=k-no",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi8VAOHCtapJA5roVQHxlSILwcn-jcqVsHCoY-5ECQOvChpC2ODDcBLeafzTqtT6rQwxpbNzASUcp3jZgdBIZVzvoZo-uGgaO7ERvupq1yJ_oZ7ij3btNt6RrOLJoGr5k5skJ1J=k-no"
+      ],
+      "When": "4 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNPMnN2SDZBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/107138749392875943876/reviews?hl=en-US",
+      "posted_at_unix_micros": 1654625053234330,
+      "updated_at_unix_micros": 1654625178713700,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "These guys are amazing. Had a very tricky shipping container to move. They handled it with zero issue. I can’t recommend A&A enough.",
+      "text_translated": "",
+      "reply_text_original": "Thanks for the opportunity to serve you.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1654648726000000,
+      "reply_updated_at_unix_micros": 1654648726000000,
+      "published_at": "2022-06-07T18:04:13.23433Z"
+    },
+    {
+      "Name": "Running4food",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXXZZhUvgl1TuAV448Vtlnh-smO-5ERh6Ky4pQhs0c5HskJuY4=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Jimmy is great!!! Had a great experience with them.. absolutely recommend. I have my old car taken out of my backyard… awesome..",
+      "Images": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Whwd7LeOm92ExU5hFVF9q6diiX6xvf2uPhNS8U6rC53ke90Ucd0sVMmi4FD38v0Qqbhqy5oLz9q09NR_AMKmZ71Y_21vuKQB1ylfGGjDyOw3MZJtA659y1C38wu27yxr3zFD2Ax=k-no"
+      ],
+      "When": "3 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSURGNDdqcHl3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/116886447829916065637/reviews?hl=en-US",
+      "posted_at_unix_micros": 1699560707136910,
+      "updated_at_unix_micros": 1699560707136910,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Jimmy is great!!! Had a great experience with them.. absolutely recommend. I have my old car taken out of my backyard… awesome..",
+      "text_translated": "",
+      "reply_text_original": "We are so glad we were able to help you get your car out the back yard.Thanks for giving us the opportunity to serve you 😁",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1699629560000000,
+      "reply_updated_at_unix_micros": 1699629560000000,
+      "published_at": "2023-11-09T20:11:47.13691Z"
+    },
+    {
+      "Name": "Kimyen Pham",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXaKB35dKVKSWoDL9i2CtvOlCdtTspqCHl_lcBvWN8wZmutcUk=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "OMG. Talk about life savers! Shawn and his crew at A&A Crane are fantastic. We had a container delivered with a statue weighing about 18, 000 pounds. The rental company we had arranged to deliver the equipment did not show and left us in a bind. We reached out to Shawn and within the hour he was there with the crane and equipment needed to lift the statue out of the container and place it on the platform we had prepared for it. Shawn and his crew were professional and fast. But, safety was a top priority to them. The statue is now in place and we have deep gratitude for Shawn , his entire crew and the great job they did? We highly recommend A&A Crane services.  The number #1 crane company in the Valley.",
+      "Images": null,
+      "When": "a year ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pKVlVYRjZXWE10UlhsbWNWUjJZbGRNVDJJM00xRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114144624594691867416/reviews?hl=en-US",
+      "posted_at_unix_micros": 1754926505687108,
+      "updated_at_unix_micros": 1754926505687108,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "OMG. Talk about life savers! Shawn and his crew at A&A Crane are fantastic. We had a container delivered with a statue weighing about 18, 000 pounds. The rental company we had arranged to deliver the equipment did not show and left us in a bind. We reached out to Shawn and within the hour he was there with the crane and equipment needed to lift the statue out of the container and place it on the platform we had prepared for it. Shawn and his crew were professional and fast. But, safety was a top priority to them. The statue is now in place and we have deep gratitude for Shawn , his entire crew and the great job they did? We highly recommend A&A Crane services.  The number #1 crane company in the Valley.",
+      "text_translated": "",
+      "reply_text_original": "Thank you so much Kim, for your kind words it was our pleasure assisting you.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1755276588000000,
+      "reply_updated_at_unix_micros": 1756176220000000,
+      "published_at": "2025-08-11T15:35:05.687108Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
